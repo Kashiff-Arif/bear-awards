@@ -1,0 +1,30 @@
+.form {
+    margin-bottom: 0;
+    &-control {
+        font-size: rem(20px);
+        font-weight: 400;
+        height: 54px;
+        padding: 0 1rem;
+        &::placeholder {
+            color: #000;
+            opacity: 0.8;
+        }
+    }
+    &-group {
+        margin-bottom: rem(30px);
+        @media screen and (max-width: 991px) {
+            margin-bottom: rem(25px);
+        }
+    }
+}
+.error-msg {
+    font-size: 10px;
+    color: var(--primary);
+    display: block;
+    margin-top: 7px;
+}
+textarea.form-control {
+    height: 120px;
+    padding: rem(16px) 14px;
+    resize: none;
+}

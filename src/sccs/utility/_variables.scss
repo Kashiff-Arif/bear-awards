@@ -1,0 +1,122 @@
+@font-face {
+    font-family: 'Nexa';
+    src: url('../fonts/nexa-regular/nexaregular.eot');
+    src: url('../fonts/nexa-regular/nexaregular.eot') format('embedded-opentype'),
+        url('../fonts/nexa-regular/nexaregular.woff2') format('woff2'),
+        url('../fonts/nexa-regular/nexaregular.woff') format('woff'),
+        url('../fonts/nexa-regular/nexaregular.ttf') format('truetype'),
+        url('../fonts/nexa-regular/nexaregular.svg#nexaregular') format('svg');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+}
+@font-face {
+    font-family: 'Nexa';
+    src: url('../fonts/nexa-bold/NexaBold.eot');
+    src: url('../fonts/nexa-bold/NexaBold.eot') format('embedded-opentype'),
+        url('../fonts/nexa-bold/NexaBold.woff2') format('woff2'),
+        url('../fonts/nexa-bold/NexaBold.woff') format('woff'),
+        url('../fonts/nexa-bold/NexaBold.ttf') format('truetype'),
+        url('../fonts/nexa-bold/NexaBold.svg#NexaBold') format('svg');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+}
+@font-face {
+    font-family: 'Nexa';
+    src: url('../fonts/nexa-book/NexaBook.eot');
+    src: url('../fonts/nexa-book/NexaBook.eot') format('embedded-opentype'),
+         url('../fonts/nexa-book/NexaBook.woff2') format('woff2'),
+         url('../fonts/nexa-book/NexaBook.woff') format('woff'),
+         url('../fonts/nexa-book/NexaBook.ttf') format('truetype'),
+         url('../fonts/nexa-book/NexaBook.svg#NexaBook') format('svg');
+         font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+}
+@font-face {
+    font-family: 'Nexa';
+    src: url('../fonts/nexa-heavy/Nexa-Heavy.woff2') format('woff2'),
+        url('../fonts/nexa-heavy/Nexa-Heavy.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Varsity';
+    src: url('../fonts/varsity-r/VarsityRegular.woff2') format('woff2'),
+        url('../fonts/varsity-r/VarsityRegular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Varsity';
+    src: url('../fonts/varsity-b/VarsityTeamBold.woff2') format('woff2'),
+        url('../fonts/varsity-b/VarsityTeamBold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --primary: #6D0D25;
+    --secondary: #B3804B;
+    --textcolor: #000000;
+    --textcolor-secondary: #414141;
+    --gray:#A7A9AC;
+}
+
+@import "functions";
+// Fonts
+
+$primary-font: "Nexa", sans-serif;
+$secondary-font: "Varsity", sans-serif;
+
+//** Primary Font
+// font sizes
+$h--1: (
+    base: rem(80px),
+    mobile: rem(55px),
+    tablet: rem(65px),
+    wide: rem(80px),
+);
+$h--2: (
+    base: rem(50px),
+    mobile: rem(30px),
+    tablet: rem(40px),
+    wide: rem(50px),
+);
+$h--3: (
+    base: rem(50px),
+    mobile: rem(30px),
+    tablet: rem(40px),
+    wide: rem(50px),
+);
+$h--4: (
+    base: rem(40px),
+    mobile: rem(28px),
+    tablet: rem(34px),
+    wide: rem(40px),
+);
+$h--5: (
+    base: rem(28px),
+    mobile: rem(23px),
+    tablet: rem(25px),
+    wide: rem(28px),
+);
+$h--6: (
+    base: rem(18px),
+    mobile: rem(15px),
+    tablet: rem(15px),
+    wide: rem(18px),
+);
+$p: rem(24px);
+$p--large: rem(24px);
+$p--medium: rem(21px);
+$p--small: rem(17px);
+$breakpoints: (
+    mobile: 320px,
+    tablet: 991px,
+    wide: 1300px,
+) !default;

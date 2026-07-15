@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'NexaBook';
+    src: url('fonts/NexaBook.eot');
+    src: url('fonts/NexaBook.eot') format('embedded-opentype'),
+         url('fonts/NexaBook.woff2') format('woff2'),
+         url('fonts/NexaBook.woff') format('woff'),
+         url('fonts/NexaBook.ttf') format('truetype'),
+         url('fonts/NexaBook.svg#NexaBook') format('svg');
+}

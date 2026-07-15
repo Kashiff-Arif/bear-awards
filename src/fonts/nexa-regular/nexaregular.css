@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'nexaregular';
+    src: url('fonts/nexaregular.eot');
+    src: url('fonts/nexaregular.eot') format('embedded-opentype'),
+         url('fonts/nexaregular.woff2') format('woff2'),
+         url('fonts/nexaregular.woff') format('woff'),
+         url('fonts/nexaregular.ttf') format('truetype'),
+         url('fonts/nexaregular.svg#nexaregular') format('svg');
+}
